@@ -1,2 +1,3 @@
 # coding_club
-practice for git 
+practice for git
+lets start
